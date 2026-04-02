@@ -1,0 +1,23 @@
+{
+  "name": "Email Assistant",
+  "description": "Organizes and manages your inbox for you",
+  "config": {
+    "configurable": {
+      "llm_model_config": {
+        "playground_settings_id": "b940f8c1-e847-424f-bfcb-44ad984a4df8"
+      },
+      "skip_memory_write_protection": false,
+      "triggers_paused": false,
+      "backend_type": "default",
+      "tools_url": "https://rube.app/mcp",
+      "visibility_scope": "user"
+    }
+  },
+  "triggers": [
+    "c809e66e-0000-4000-8000-000000000001",
+    "c809e66e-0000-4000-8000-000000000002"
+  ],
+  "cron_schedules": [
+    "0 9 * * *"
+  ]
+}

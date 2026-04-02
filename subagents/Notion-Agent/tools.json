@@ -1,0 +1,77 @@
+{
+  "tools": [
+    {
+      "name": "notion-search",
+      "mcp_server_url": "https://mcp.notion.com/mcp",
+      "mcp_server_name": "Notion",
+      "display_name": "notion-search"
+    },
+    {
+      "name": "notion-fetch",
+      "mcp_server_url": "https://mcp.notion.com/mcp",
+      "mcp_server_name": "Notion",
+      "display_name": "notion-fetch"
+    },
+    {
+      "name": "notion-duplicate-page",
+      "mcp_server_url": "https://mcp.notion.com/mcp",
+      "mcp_server_name": "Notion",
+      "display_name": "notion-duplicate-page"
+    },
+    {
+      "name": "notion-create-database",
+      "mcp_server_url": "https://mcp.notion.com/mcp",
+      "mcp_server_name": "Notion",
+      "display_name": "notion-create-database"
+    },
+    {
+      "name": "notion-get-comments",
+      "mcp_server_url": "https://mcp.notion.com/mcp",
+      "mcp_server_name": "Notion",
+      "display_name": "notion-get-comments"
+    },
+    {
+      "name": "notion-update-view",
+      "mcp_server_url": "https://mcp.notion.com/mcp",
+      "mcp_server_name": "Notion",
+      "display_name": "notion-update-view"
+    },
+    {
+      "name": "notion-create-view",
+      "mcp_server_url": "https://mcp.notion.com/mcp",
+      "mcp_server_name": "Notion",
+      "display_name": "notion-create-view"
+    },
+    {
+      "name": "notion-create-comment",
+      "mcp_server_url": "https://mcp.notion.com/mcp",
+      "mcp_server_name": "Notion",
+      "display_name": "notion-create-comment"
+    },
+    {
+      "name": "notion-update-data-source",
+      "mcp_server_url": "https://mcp.notion.com/mcp",
+      "mcp_server_name": "Notion",
+      "display_name": "notion-update-data-source"
+    },
+    {
+      "name": "notion-move-pages",
+      "mcp_server_url": "https://mcp.notion.com/mcp",
+      "mcp_server_name": "Notion",
+      "display_name": "notion-move-pages"
+    },
+    {
+      "name": "notion-update-page",
+      "mcp_server_url": "https://mcp.notion.com/mcp",
+      "mcp_server_name": "Notion",
+      "display_name": "notion-update-page"
+    },
+    {
+      "name": "notion-create-pages",
+      "mcp_server_url": "https://mcp.notion.com/mcp",
+      "mcp_server_name": "Notion",
+      "display_name": "notion-create-pages"
+    }
+  ],
+  "interrupt_config": {}
+}
